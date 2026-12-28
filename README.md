@@ -244,6 +244,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Meld Encrypt](https://github.com/meld-cp/obsidian-encrypt)** — Password-protect individual notes or inline text blocks using AES encryption.
 * **[Find Unlinked Files](https://github.com/Vinzent03/find-unlinked-files)** — Identifies orphaned notes and broken internal links across your vault.
 * **[Trash Explorer](https://github.com/proog/obsidian-trash-explorer)** — Browse, preview, and restore deleted files from Obsidian's `.trash` folder.
+* **[MCP & OpenAPI Security Guard](https://github.com/NeuramanceHQ/obsidian-mcp-openapi-guard)** — Offline prompt-injection, secret-leak, and OpenAPI/MCP security auditor for vault notes and code blocks powered by an embedded 0-import Wasm64 kernel (desktop and mobile; MIT, installable via BRAT).
 
 ---
 
