@@ -226,6 +226,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[NiceScribe](https://github.com/nicescribe/nicescribe-obsidian)** — Transcribe audio files, video recordings, or YouTube links and sync timestamped, speaker-labeled transcripts and AI summaries into your vault via OAuth 2.1 (desktop and mobile; requires a NiceScribe account, 2 hours/month free).
 * **[TranscriptFetch](https://github.com/TranscriptFetch/obsidian-transcriptfetch)** - Inserts transcripts of YouTube, TikTok and Instagram videos into notes with timestamps, using a TranscriptFetch API key.
 * **[Image Upload Toolkit](https://github.com/addozhang/obsidian-image-upload-toolkit)** — Uploads local images to Imgur, GitHub, Cloudflare R2, AWS S3 and other hosts and rewrites the Markdown links; useful when publishing to static sites.
+* **[AccessTag ADA PDF & WCAG Auditor](https://github.com/NeuramanceHQ/obsidian-accesstag-ada-auditor)** — Offline ISO 14289-1 (PDF/UA-1) and WCAG 2.2 AA accessibility auditor for vault PDFs and Markdown notes powered by an embedded 0-import Wasm64 kernel (desktop and mobile; MIT, installable via BRAT).
 
 ### Developer & Code Tools
 
